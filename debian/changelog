@@ -10,6 +10,10 @@ gst-plugins-good1.0 (1.24.13-0deepin14) unstable; urgency=medium
     https://gitlab.freedesktop.org/gstreamer/gstreamer/-
     /commit/bf14ac8782c7ea23c04c3b322d2ba9366f906503,https://gitlab.free
     desktop.org/gstreamer/gstreamer/-/merge_requests/12991
+  * fix(cve): CVE-2026-119843 (unknown) - flvdemux: Avoid assertions on
+    corrupted streams   Upstream:
+    https://gitlab.freedesktop.org/gstreamer/gstreamer/-
+    /commit/793b5b5b76f32aa8591136a7d65d4808e8b75c55
 
  -- zhanghongyuan <zhanghongyuan@uniontech.com>  Tue, 10 Nov 2026 11:12:12 +0800
 
