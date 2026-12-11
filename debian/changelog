@@ -1,3 +1,16 @@
+gst-plugins-good1.0 (1.24.13-0deepin15) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-135216 (high) - rtpmparobustdepay: Check for
+    enough available data in all cases before parsing payload descriptor
+    Upstream:
+    https://github.com/GStreamer/gstreamer/commit/98785e34c98106e5cc2245
+    f195fae68504781c77,https://gitlab.freedesktop.org/gstreamer/gstreame
+    r/-
+    /merge_requests/12530,https://gitlab.freedesktop.org/gstreamer/gstre
+    amer/-/merge_requests/13426
+
+ -- deepin-ci-robot <packages@deepin.org>  Sat, 12 Dec 2026 04:46:56 +0800
+
 gst-plugins-good1.0 (1.24.13-0deepin14) unstable; urgency=medium
 
   * fix: build taglib plugin against taglib2, drop libtag1v5 dependency
