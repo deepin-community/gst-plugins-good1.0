@@ -12,6 +12,10 @@ gst-plugins-good1.0 (1.24.13-0deepin15) unstable; urgency=medium
     when allocating the filter history   Upstream:
     https://gitlab.freedesktop.org/gstreamer/gstreamer/-
     /merge_requests/13435
+  * fix(cve): CVE-2026-145199 (unknown) - flvdemux: Bound AMF metadata
+    nesting depth   Upstream:
+    https://gitlab.freedesktop.org/gstreamer/gstreamer/-
+    /merge_requests/13438
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 12 Dec 2026 04:46:56 +0800
 
