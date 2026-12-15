@@ -16,6 +16,14 @@ gst-plugins-good1.0 (1.24.13-0deepin15) unstable; urgency=medium
     nesting depth   Upstream:
     https://gitlab.freedesktop.org/gstreamer/gstreamer/-
     /merge_requests/13438
+  * fix(cve): CVE-2026-135214 (high) - rtpj2kdepay: Don't use the no-mh-
+    id sentinel as an array index   Upstream:
+    https://gitlab.freedesktop.org/gstreamer/gstreamer/-
+    /commit/a846fbddb69fa8b80fca27769bcdda5f47942475,https://gitlab.free
+    desktop.org/gstreamer/gstreamer/-
+    /commit/9bf5ebbeb488241a75f5f5ef0769f7a8744e9696,https://gitlab.free
+    desktop.org/gstreamer/gstreamer/-
+    /commit/8578860af5b55844e0f1949b4421f666adb5b41d
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 12 Dec 2026 04:46:56 +0800
 
