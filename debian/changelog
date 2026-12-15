@@ -1,3 +1,9 @@
+gst-plugins-good1.0 (1.24.13-0deepin15) unstable; urgency=medium
+
+  * Bump version to 1.24.13-0deepin15
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:34:18 +0800
+
 gst-plugins-good1.0 (1.24.13-0deepin14) unstable; urgency=medium
 
   * fix: build taglib plugin against taglib2, drop libtag1v5 dependency
