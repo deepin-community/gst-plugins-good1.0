@@ -1,4 +1,4 @@
-gst-plugins-good1.0 (1.24.13-0deepin15) unstable; urgency=medium
+gst-plugins-good1.0 (1.24.13-0deepin16) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135216 (high) - rtpmparobustdepay: Check for
     enough available data in all cases before parsing payload descriptor
